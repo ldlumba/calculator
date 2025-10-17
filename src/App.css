@@ -1,0 +1,106 @@
+.container-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #FFEFF4;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #AD3965;
+  text-align: center;
+}
+
+.calculator-container {
+  background: #FFF6FA;
+  padding: 24px 30px 30px 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  min-width: 280px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.display {
+  width: 100%;
+  height: 60px;
+  font-size: 1.7rem;
+  margin-bottom: 16px;
+  text-align: right;
+  border: none;
+  background: #FFD6E6;
+  border-radius: 10px;
+  padding: 10px;
+  color: #AD3965;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+  margin-top: 10px;
+}
+
+button {
+  font-size: 1.4rem;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #F4B6CC;
+  color: #AD3965;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+  box-shadow: 0 2px #C58BB4;
+}
+
+button:hover {
+  background: #F09CAD;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operators */
+.operator {
+  background: #FEE8EF;
+  color: #AD3965;
+}
+.operator:hover {
+  background: #FFD6E6;
+}
+
+/* Equals */
+.equal {
+  background: #F09CAD;
+  color: #fff;
+}
+.equal:hover {
+  background: #EA5A80;
+}
+
+/* Clear */
+.clear {
+  background: #EA5A80;
+  color: #fff;
+}
+.clear:hover {
+  background: #C03552;
+}
+
+/* Surname Button */
+.surname {
+  background: #FFD6E6;
+  color: #AD3965;
+  grid-column: span 4;
+}
+.surname:hover {
+  background: #F09CAD;
+  color: #fff;
+}
